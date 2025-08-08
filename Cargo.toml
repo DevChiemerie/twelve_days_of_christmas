@@ -1,0 +1,6 @@
+[package]
+name = "seven_days_of_christmass"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
